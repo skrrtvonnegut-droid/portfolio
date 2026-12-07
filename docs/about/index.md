@@ -1,15 +1,10 @@
 # About
 
-I am a Systems Administrator working primarily in the Microsoft ecosystem, with a focus on automation, identity governance, operational reliability, and technical knowledge that survives beyond the person who first solved the problem.
+I’m a Systems Administrator working primarily in the Microsoft ecosystem. I’m particularly interested in automation, identity governance, and how we can make systems easier to support without depending on the person who originally set them up.
 
-My work often sits between several layers at once:
+When something breaks, I want to know more than how to fix it. What allowed the issue to happen? Who depends on the system? What can I leave behind so the next person has an easier time working on it?
 
-- The immediate technical issue
-- The control or dependency that allowed it to recur
-- The people who need the system to remain usable
-- The documentation and ownership model that keep it operable later
-
-I am especially interested in systems that become quieter through better structure: clear ownership, explicit lifecycle states, reviewable automation, useful telemetry, and documentation that explains both **how** and **why**.
+That’s where a lot of my interest in governance comes from: knowing who owns a system, how access changes over time, what an automation is doing, and why a decision was made. I’ve been applying the same thinking to how we adopt AI tools at work.
 
 ## Published operating model (1)
 
@@ -24,4 +19,4 @@ Every substantive artifact identifies its provenance:
 - **Adapted:** materially transformed from an attributed external source
 - **External reference:** linked for context and never presented as my work
 
-A polished document is not automatically evidence. The portfolio favors artifacts that reveal judgment, constraints, validation, and operational impact.
+A polished document isn’t necessarily evidence of good work. I’d rather show what the problem was, why a decision made sense, how it was tested, and what changed.

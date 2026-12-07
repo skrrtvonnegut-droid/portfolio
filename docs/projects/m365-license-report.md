@@ -28,7 +28,7 @@ updated: 2026-08-15
 
 Microsoft 365 licensing decisions are easy to reduce to a seat count, but useful governance requires more context. An administrator may need to distinguish direct from group-based assignment, understand disabled service plans, identify dormant identities, compare purchased capacity with assigned capacity, and interpret cost signals without assuming that inactivity automatically means an account or license is safe to remove.
 
-The Microsoft 365 License Report is a PowerShell working artifact built to bring those signals into one report that can support review and investigation.
+The report brings those signals together in PowerShell so an administrator has a starting point for reviewing licenses and investigating what they find.
 
 ## What the public project does
 

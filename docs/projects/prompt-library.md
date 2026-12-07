@@ -30,7 +30,7 @@ Prompts are often treated as disposable text: useful once, copied into another c
 
 Prompt Library treats reusable AI instructions more like maintained artifacts. Human-readable Markdown contains the canonical body, while a machine-readable catalog supplies stable identity, aliases, domain, classification, lifecycle, and routing metadata.
 
-The goal is not to turn every sentence into infrastructure. It is to give recurring capabilities enough structure that they can be found, inspected, versioned, validated, and improved without losing their meaning.
+I don’t need to turn every prompt into infrastructure. But when I keep coming back to one, I want to be able to find it, understand what it does, and improve it without losing track of the original.
 
 ## Artifact model
 

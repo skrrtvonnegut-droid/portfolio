@@ -29,7 +29,7 @@ updated: 2026-08-15
 
 Modern SaaS tools are individually capable but collectively fragmented. Documents, code, tasks, conversations, and decisions often live in systems that each understand only their own data model. Connecting them usually means brittle point-to-point automations, duplicated records, or handing another platform broad custody over the whole environment.
 
-The People’s Grimoire explores a different model: a user-owned coordination layer where applications remain distinct carriers, but can participate in shared resource, event, policy, and provenance contracts.
+The People’s Grimoire explores whether we can coordinate work across those tools without making any one of them the center of everything. The design uses a user-owned coordination layer with shared resource, event, policy, and provenance contracts.
 
 The project is intentionally pre-alpha. Its current value is architectural and experimental rather than a claim of production-ready universal synchronization.
 

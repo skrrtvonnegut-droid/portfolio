@@ -35,7 +35,7 @@ Teams rarely suffer from a total absence of documentation. They suffer from a mi
 - several copies of the same instructions in different tools;
 - documentation work that begins after memory has already faded.
 
-The underlying problem is architectural: every piece of knowledge is treated as “a document,” even though different operational questions require different artifacts.
+We tend to call all of this documentation, but a runbook, a design decision, and a troubleshooting note serve different purposes. It helps to be clear about which one we’re actually trying to create.
 
 ## Desired outcome
 

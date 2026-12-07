@@ -33,7 +33,7 @@ featured: false
 
 ## Purpose
 
-A postmortem should do more than explain why service was restored.
+Getting the service back up is not the end of the incident. A postmortem should help us understand what happened and what we can change before it happens again.
 
 Its purpose is to preserve enough evidence and reasoning that the organization can:
 

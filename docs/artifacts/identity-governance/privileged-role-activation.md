@@ -27,7 +27,7 @@ updated: 2026-08-15
 
 Permanent administrative assignments are convenient, but they widen the window in which a compromised account, mistaken command, or unattended session can cause harm. They also blur accountability: a directory may show who *can* administer a system without showing when privileged access was actually needed or used.
 
-The operating goal is to make privilege **eligible, temporary, justified, observable, and reviewable**.
+The aim is to give administrators the access they need when they need it, with a record of why they used it and when it ends.
 
 ## Desired outcome
 

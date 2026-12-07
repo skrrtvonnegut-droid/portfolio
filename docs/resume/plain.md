@@ -8,7 +8,7 @@ hide:
 
 <!-- Generated file template. Do not place manually maintained resume copy here. -->
 
-<div class="resume-shell resume--plain" data-resume-state="approved" data-resume-version="resume-2026-08-15" data-resume-content-hash="57cb4d5bea580358156b240028e9c8be6276ea74ee8d0612d7a711cffe60bd06">
+<div class="resume-shell resume--plain" data-resume-state="approved" data-resume-version="resume-2026-12-06" data-resume-content-hash="7218e8d6f52a3e2c22cf32610c499e4e111cdfffd0d29a6911ce7dac313bcd85">
   <nav class="resume__utility" aria-label="Resume formats">
     <a href="../">Styled</a>
     <span aria-current="page">Plain / ATS-friendly</span>
@@ -24,7 +24,7 @@ hide:
   </header>
   <section class="resume__section resume__summary" aria-labelledby="resume-summary">
     <h2 id="resume-summary" class="resume__section-title">Professional summary</h2>
-    <p>Systems Administrator specializing in Microsoft 365 administration, identity and access governance, endpoint management, security operations, and automation. I work where systems, people, and process meet—turning recurring operational friction into governed, repeatable systems through PowerShell automation, stronger lifecycle controls, and durable documentation. My focus is making enterprise platforms more reliable, supportable, and less dependent on manual work or tribal knowledge.</p>
+    <p>I’m a Systems Administrator working primarily in Microsoft 365, with a focus on identity and access governance, endpoint management, security operations, and automation. When a problem keeps coming back, I look for what can be fixed in the system itself. That often means automating a manual task with PowerShell, improving an access or lifecycle control, or documenting a process so the next person doesn’t have to figure it out from scratch.</p>
   </section>
   <section class="resume__section resume__skills" aria-labelledby="resume-skills">
     <h2 id="resume-skills" class="resume__section-title">Core capabilities</h2>
@@ -96,13 +96,14 @@ hide:
         </header>
         <ul class="resume__highlights">
           <li>Administer Microsoft 365 services across identity, endpoint management, collaboration, email, security, licensing, and automation.</li>
-          <li>Led the organization’s migration from on-premises Exchange to Exchange Online, modernizing messaging operations and support.</li>
-          <li>Implemented HRIS-to-Active Directory provisioning and dynamic groups to improve identity data accuracy, standardize access and licensing assignment, and reduce manual administration.</li>
+          <li>Led the migration from on-premises Exchange to Exchange Online, moving messaging operations and support to Microsoft 365.</li>
+          <li>Implemented HRIS-to-Active Directory provisioning and dynamic groups to keep identity data accurate, standardize access and license assignments, and reduce manual work.</li>
           <li>Build and maintain PowerShell automation for identity lifecycle tasks, endpoint provisioning, auditing, and licensing governance.</li>
-          <li>Strengthen identity and security governance through privileged access reviews, risky-user investigations, access remediation, licensing audits, and security-alert triage.</li>
+          <li>Strengthen identity and security governance by reviewing privileged access and licensing, investigating risky-user activity and security alerts, and remediating access issues to reduce risk.</li>
           <li>Administer Intune and Defender for Endpoint for device enrollment, configuration, compliance, application access, and endpoint protection in an enterprise Windows environment.</li>
-          <li>Create governance registers, runbooks, and operational procedures that turn recurring work and tribal knowledge into repeatable, supportable processes.</li>
-          <li>Partner with Service Desk, Infrastructure, HR, Security, Finance, vendors, and business teams to resolve cross-functional issues and design sustainable production solutions.</li>
+          <li>Build governance registers, runbooks, and procedures that make recurring work easier to repeat and support without relying on one person’s memory.</li>
+          <li>Helped shape the organization’s adoption and governance of AI tools by developing organization-wide AI usage instructions, contributing to permission models, and creating a framework for evaluating AI requests and a registry of governance decisions.</li>
+          <li>Work with Service Desk, Infrastructure, HR, Security, Finance, vendors, and business teams to resolve issues that cross systems and build solutions those teams can support.</li>
         </ul>
       </section>
       <section class="resume__entry" aria-labelledby="experience-tech-support-analyst">
@@ -116,10 +117,10 @@ hide:
         </header>
         <ul class="resume__highlights">
           <li>Automated Windows workstation provisioning and configuration with PowerShell, improving build consistency and reducing manual setup.</li>
-          <li>Consolidated and expanded internal knowledge-base documentation, giving the Service Desk more reliable troubleshooting and onboarding material.</li>
+          <li>Consolidated and expanded the internal knowledge base so the Service Desk had more reliable material for troubleshooting and onboarding.</li>
           <li>Supported Windows desktops and laptops, Android devices, Microsoft 365, printers, VPN, authentication, and network access in an enterprise environment.</li>
           <li>Partnered with Infrastructure and Systems teams on escalated incidents involving servers, identity, networking, and enterprise applications.</li>
-          <li>Delivered clear, outcome-focused support across the workforce, including executive users.</li>
+          <li>Provided clear technical support to employees across the organization, including executive users.</li>
         </ul>
       </section>
       <section class="resume__entry" aria-labelledby="experience-system-support-specialist">

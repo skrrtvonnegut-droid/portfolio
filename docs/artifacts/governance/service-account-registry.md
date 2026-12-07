@@ -27,7 +27,7 @@ updated: 2026-08-15
 
 Human identities usually have an understandable lifecycle: someone joins, changes roles, and eventually leaves. Non-human identities often do not. A service account may begin as a temporary integration credential, accumulate permissions as dependencies grow, survive several system owners, and remain enabled long after nobody can clearly explain what would break if it disappeared.
 
-The technical risk is not only excessive privilege. It is **unknown purpose, unknown ownership, unknown dependency, and unknown retirement cost**.
+Excessive privilege is only part of the risk. Sometimes the harder question is whether anyone knows what the account does, who owns it, or what would break if we disabled it.
 
 ## Desired outcome
 
