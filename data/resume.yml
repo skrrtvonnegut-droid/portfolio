@@ -2,16 +2,16 @@ schema_version: 1
 resume_id: portfolio.resume.canonical
 release:
   state: approved
-  version: resume-2026-08-15
-  approved_at: "2026-08-15T21:19:32-07:00"
-  content_hash: "57cb4d5bea580358156b240028e9c8be6276ea74ee8d0612d7a711cffe60bd06"
+  version: resume-2026-12-06
+  approved_at: "2026-12-06T16:11:21-08:00"
+  content_hash: "7218e8d6f52a3e2c22cf32610c499e4e111cdfffd0d29a6911ce7dac313bcd85"
 basics:
   name: Breezy Lynne
   headline: Systems Administrator | Microsoft 365 | Identity & Access | Automation
   location: null
   links: []
 summary:
-  - Systems Administrator specializing in Microsoft 365 administration, identity and access governance, endpoint management, security operations, and automation. I work where systems, people, and process meet—turning recurring operational friction into governed, repeatable systems through PowerShell automation, stronger lifecycle controls, and durable documentation. My focus is making enterprise platforms more reliable, supportable, and less dependent on manual work or tribal knowledge.
+  - I’m a Systems Administrator working primarily in Microsoft 365, with a focus on identity and access governance, endpoint management, security operations, and automation. When a problem keeps coming back, I look for what can be fixed in the system itself. That often means automating a manual task with PowerShell, improving an access or lifecycle control, or documenting a process so the next person doesn’t have to figure it out from scratch.
 skills:
   - id: microsoft-cloud
     label: Microsoft & Cloud
@@ -71,13 +71,14 @@ experience:
     current: true
     highlights:
       - Administer Microsoft 365 services across identity, endpoint management, collaboration, email, security, licensing, and automation.
-      - Led the organization’s migration from on-premises Exchange to Exchange Online, modernizing messaging operations and support.
-      - Implemented HRIS-to-Active Directory provisioning and dynamic groups to improve identity data accuracy, standardize access and licensing assignment, and reduce manual administration.
+      - Led the migration from on-premises Exchange to Exchange Online, moving messaging operations and support to Microsoft 365.
+      - Implemented HRIS-to-Active Directory provisioning and dynamic groups to keep identity data accurate, standardize access and license assignments, and reduce manual work.
       - Build and maintain PowerShell automation for identity lifecycle tasks, endpoint provisioning, auditing, and licensing governance.
-      - Strengthen identity and security governance through privileged access reviews, risky-user investigations, access remediation, licensing audits, and security-alert triage.
+      - Strengthen identity and security governance by reviewing privileged access and licensing, investigating risky-user activity and security alerts, and remediating access issues to reduce risk.
       - Administer Intune and Defender for Endpoint for device enrollment, configuration, compliance, application access, and endpoint protection in an enterprise Windows environment.
-      - Create governance registers, runbooks, and operational procedures that turn recurring work and tribal knowledge into repeatable, supportable processes.
-      - Partner with Service Desk, Infrastructure, HR, Security, Finance, vendors, and business teams to resolve cross-functional issues and design sustainable production solutions.
+      - Build governance registers, runbooks, and procedures that make recurring work easier to repeat and support without relying on one person’s memory.
+      - Helped shape the organization’s adoption and governance of AI tools by developing organization-wide AI usage instructions, contributing to permission models, and creating a framework for evaluating AI requests and a registry of governance decisions.
+      - Work with Service Desk, Infrastructure, HR, Security, Finance, vendors, and business teams to resolve issues that cross systems and build solutions those teams can support.
   - id: tech-support-analyst
     order: 20
     role: Tech Support Analyst
@@ -88,10 +89,10 @@ experience:
     current: false
     highlights:
       - Automated Windows workstation provisioning and configuration with PowerShell, improving build consistency and reducing manual setup.
-      - Consolidated and expanded internal knowledge-base documentation, giving the Service Desk more reliable troubleshooting and onboarding material.
+      - Consolidated and expanded the internal knowledge base so the Service Desk had more reliable material for troubleshooting and onboarding.
       - Supported Windows desktops and laptops, Android devices, Microsoft 365, printers, VPN, authentication, and network access in an enterprise environment.
       - Partnered with Infrastructure and Systems teams on escalated incidents involving servers, identity, networking, and enterprise applications.
-      - Delivered clear, outcome-focused support across the workforce, including executive users.
+      - Provided clear technical support to employees across the organization, including executive users.
   - id: system-support-specialist
     order: 30
     role: System Support Specialist

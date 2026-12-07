@@ -33,7 +33,7 @@ featured: true
 
 ## The idea
 
-A useful systems administrator does more than restore service when something breaks. The deeper work is to reduce how often the same class of problem needs human attention again.
+Restoring service is usually the first thing I need to do when something breaks. What interests me is what happens afterward: can I change something so that the same problem doesn’t need someone’s attention again?
 
 I use a simple question to frame that work:
 
@@ -253,4 +253,4 @@ This operating model reflects a systems-administration practice centered on:
 - risk reduction without false precision;
 - designing systems that remain understandable after the original implementer moves on.
 
-The point is not to make systems motionless. It is to make change less surprising.
+I don’t expect the systems I administer to stop changing. I want the next change to be a little less surprising.

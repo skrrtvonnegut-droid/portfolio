@@ -1,10 +1,10 @@
 # Systems, governance, and automation
 
-I build and administer systems with a simple operational aim:
+There’s a question I come back to in my work as a Systems Administrator:
 
-> Make tomorrow quieter.
+> Where did I make tomorrow quieter?
 
-That means reducing hidden dependencies, tightening identity and access controls, automating repeatable work, documenting the reasoning behind systems, and designing operations that remain understandable after the immediate problem has passed.
+Sometimes that means fixing an access issue. Other times it means automating a task, documenting a dependency, or writing down why we made a decision. I want the systems I work on to be easier to understand and support the next time something goes wrong.
 
 ## Published evidence
 
@@ -46,11 +46,11 @@ Browse the generated [artifact index](artifact-index.md) for canonical kinds, do
 - **Governance:** ownership, lifecycle controls, review cadence, auditability, and risk reduction
 - **Automation:** practical PowerShell, Python, and workflow design
 - **Documentation:** design documents, runbooks, procedures, knowledge articles, and postmortems
-- **AI systems:** reusable prompt and skill registries, connector contracts, privacy boundaries, and human-governed automation
+- **AI systems:** enterprise AI adoption and governance, reusable prompts and skills, connector contracts, and human oversight
 - **Learning:** experiments that become durable technical capability rather than disposable notes
 
 ## Evidence, not theater
 
-Artifacts enter this repository only after they have been separated from private source material, reconstructed, attributed, and reviewed. Employer-specific implementation details stay private. Public work emphasizes the problem, reasoning, controls, trade-offs, validation, and transferable outcome.
+A lot of my work happens in systems that can’t be made public. What I can share is the problem, how I thought about it, the controls and trade-offs involved, and what someone else might learn from it. I review and attribute each artifact before publishing it; employer-specific implementation details stay private.
 
 The [methodology](methodology/index.md) explains how the publication membrane works.

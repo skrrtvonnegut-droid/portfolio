@@ -35,7 +35,7 @@ featured: false
 
 Software requests are rarely just questions about whether a product has a useful feature. A tool can solve the immediate user problem while introducing identity sprawl, unmanaged data flows, duplicate capability, unclear ownership, unexpected cost, inaccessible workflows, or a support burden that outlives the original requester.
 
-This rubric creates a repeatable way to evaluate a request without pretending every decision can be reduced to a score. It is designed to make the important questions visible, separate evidence from assumptions, and produce an explicit outcome with an owner and a review path.
+I use a rubric to make sure we’re asking the same questions each time, not to pretend that a score can make the decision for us. The record should show what we know, what we’re assuming, who owns the decision, and when it needs another look.
 
 The intended result is a decision record that can answer:
 

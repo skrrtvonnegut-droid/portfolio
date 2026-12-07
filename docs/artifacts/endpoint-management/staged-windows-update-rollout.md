@@ -30,7 +30,7 @@ Endpoint updates carry two competing risks:
 - delaying updates leaves known vulnerabilities and support gaps in place;
 - accelerating updates without staged validation can spread driver, application, or workflow failures across the fleet.
 
-A reliable patching program does not choose one risk and ignore the other. It creates a controlled path from early exposure to broad deployment, with enough telemetry and ownership to stop when evidence changes.
+We need to install updates, but we also need to know whether they will break the things people use to do their jobs. A staged rollout gives us time to observe the first devices and stop if something goes wrong.
 
 ## Desired outcome
 

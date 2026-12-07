@@ -29,7 +29,7 @@ updated: 2026-08-15
 
 Professional evidence does not emerge in one clean system. It appears in technical conversations, private knowledge bases, source repositories, experiments, incident learning, study notes, and public projects. Some of that material is genuinely portfolio-worthy, but the same sources may contain employer-confidential configuration, private identities, operational breadcrumbs, copyrighted material, or personal context.
 
-A naïve automation would solve the accumulation problem by creating a disclosure problem.
+Automatically collecting everything is easy to imagine. The harder part is making sure private material doesn’t end up somewhere it shouldn’t.
 
 The architecture therefore starts from a different principle:
 
